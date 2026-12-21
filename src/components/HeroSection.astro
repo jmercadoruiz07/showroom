@@ -55,8 +55,10 @@ const { images } = Astro.props;
 </script>
 
 <style>
+  /* Sticky so the content after it scrolls over it (see pages/index.astro). */
   .hero {
-    position: relative;
+    position: sticky;
+    top: 0;
     height: 100vh;
     height: 100svh;
     overflow: hidden;

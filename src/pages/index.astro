@@ -26,16 +26,22 @@ const featuredPicks = [
 
 <BaseLayout title="Home">
   <VerticalWordmark />
-  <HeroSection images={heroImages} />
+  <div class="home-cover">
+    <HeroSection images={heroImages} />
 
-  <main id="main-content" class="home-main">
-    <ProjectGallery tightTop stickyFilter={false} featuredPicks={featuredPicks} albumTabOrder="projectCount" />
-  </main>
+    <main id="main-content" class="home-main">
+      <ProjectGallery tightTop stickyFilter={false} featuredPicks={featuredPicks} albumTabOrder="projectCount" />
+    </main>
+  </div>
 </BaseLayout>
 
 <style>
+  /* The hero sticks to the top while the main content scrolls up over it; the wrapper ends the stick with main. */
   .home-main {
+    position: relative;
+    z-index: 1;
     padding-right: var(--wordmark-gutter);
+    background: var(--color-bone);
   }
 </style>
 
