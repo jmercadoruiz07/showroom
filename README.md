@@ -51,7 +51,7 @@ Pushing to `main` builds the site and publishes it to GitHub Pages.
 
 ## 🚀 Getting started
 
-Requires Node 22.12 or newer.
+Requires Node 22.23.4 or newer.
 
 ```sh
 npm install

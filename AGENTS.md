@@ -4,7 +4,7 @@ Engineering notes for agents working on JMR Showroom: how the project is built, 
 
 ## Overview
 
-Portfolio site for José Mercado Ruiz (print, 3D, motion). Astro 7 static site (`output: 'static'`), with React 19 islands for the hero carousel and the project gallery. Dark theme only. Deployed to GitHub Pages at `https://jmercadoruiz07.github.io/showroom`, so `base` is `/showroom` (see `astro.config.mjs`). Node 22.12 or newer.
+Portfolio site for José Mercado Ruiz (print, 3D, motion). Astro 7 static site (`output: 'static'`), with React 19 islands for the hero carousel and the project gallery. Dark theme only. Deployed to GitHub Pages at `https://jmercadoruiz07.github.io/showroom`, so `base` is `/showroom` (see `astro.config.mjs`). Node 22.23.4 or newer.
 
 All project data comes from one generated file, `src/content/projects.json`, written by `bin/fetchPortfolio.js` from ArtStation. Do not edit it by hand; change the script and re-run it.
 
